@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-mono;
+  }
+}
+
+@layer components {
+  .brutalist-card {
+    @apply border-4 border-black bg-white shadow-brutalist transition-all duration-200;
+  }
+  
+  .brutalist-card:hover {
+    @apply -translate-x-1 -translate-y-1 shadow-brutalist-hover;
+  }
+
+  .brutalist-button {
+    @apply border-4 border-black px-6 py-3 font-heading text-lg uppercase transition-all duration-200 shadow-brutalist-sm active:translate-x-1 active:translate-y-1 active:shadow-none;
+  }
+}
